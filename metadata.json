@@ -1,0 +1,6 @@
+{
+  "name": "Test Record & Speech Synthesizer",
+  "description": "Create and manage text records, perform backups, and convert record content into high-quality speech with custom prebuilt voices.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
